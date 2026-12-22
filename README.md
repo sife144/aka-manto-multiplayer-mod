@@ -2,6 +2,8 @@
 
 Play Aka Manto 赤マント in co-op with your friends! Up to 4 players.
 
+![Three players in the school library](images/group-in-the-library.jpg)
+
 ## [Download the mod here](https://github.com/sife144/aka-manto-multiplayer-mod/releases/latest)
 
 Download **AkaMantoCoop-1.1.5.zip**, not "Source code".
@@ -17,6 +19,20 @@ You need your own copy of the game, and everyone in the lobby needs the same gam
 Windows may show a warning because the exe is new and not signed. Click **More info**, then **Run anyway**.
 
 The mod doesn't change the game's own files, and you can remove it anytime with **UNINSTALL**.
+
+## Screenshots
+
+**Salim, don't turn around**
+
+![A player in a hallway with a pale face right behind him](images/behind-you.jpg)
+
+**Help your friends up, but check who's behind them**
+
+![A downed player being helped up by a friend](images/helping-a-friend-up.jpg)
+
+**Explore the school together**
+
+![Three players in a dark room](images/exploring-together.jpg)
 
 ## Found a bug?
 
